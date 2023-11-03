@@ -1,4 +1,9 @@
-Unit Test Framewroks
+Unit Test Frameworks
+
+The advantages of using a unit test framework for unit test include the following.
+- Standardized reporting format that can be integrated into third-party tools
+- Consistent diagnostics
+- Quicker read on purpose of test and cause of failure
 
 | Test Suite                                            | License  | Header-only? | Runs in Separate Process? |
 | ----------                                            | -------  | ------------ | ------------------------- |
