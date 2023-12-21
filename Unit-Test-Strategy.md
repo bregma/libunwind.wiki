@@ -90,13 +90,36 @@ The MI Tests
         - The `unw_strerror()` function
 
 - Local/Generic Sources
-    - The `mi/*address_validator.c` source file
-        - There is no difference between the local and the generic versions of this function
-           - Duplicate `mi/Laddress_validator.c` and `mi/Gaddress_validator.c` can be combined into a single `mi/unw_address_validator.c`
+    - The `mi/*address_validator.c` source files
+
+        There is no difference between the local and the generic versions of this function. Duplicate `mi/Laddress_validator.c` and `mi/Gaddress_validator.c` source files can be combined into a single `mi/unw_address_validator.c`
+
         - The `unw_address_validator()` function
+
     - The `mi/Gdestroy_adress_space.c` source files
         - The local `unw_destroy_addr_space()` function
         - The generic `unw_destroy_addr_space()` function
+
+    - The `mi/*dyn-extract.c` source files
+        - The local `unwi_extract_dynamic_proc_info()` function
+        - The generic `unwi_extract_dynamic_proc_info()` function
+
+    - The `mi/*find_dynamic_proc_info.c` source files
+        - The local `unwi_find_dynamic_proc_info()` function
+        - The generic `unwi_find_dynamic_proc_info()` function
+
+    - The `mi/*get_accessors.c` source files
+
+        The two source files (local and generic) export the same symbols but have differing implementations because they call local- and generic-mangled implementation functions.
+
+        - The local `unw_get_accessors()` function
+        - The local `unw_get_accessors_int()` function
+        - The generic `unw_get_accessors()` function
+        - The generic `unw_get_accessors_int()` function
+
+    - The `mi/*get_fpreg.c` source files
+        - The local `unw_get_fpreg()` function
+        - The generic `unw_get_fpreg()` function
 
 The Libunwind Tests
 -------------------
