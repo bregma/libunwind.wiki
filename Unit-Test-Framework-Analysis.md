@@ -1,4 +1,4 @@
-Unit Test Frameworks
+# Unit Test Frameworks
 
 The advantages of using a unit test framework for unit test include the following.
 - Standardized reporting format that can be integrated into third-party tools
@@ -16,3 +16,16 @@ The advantages of using a unit test framework for unit test include the followin
 
 1. Two headers and a C file for simple vendoring
 2. May require port to QNX (uses `#ifdef __unix__`)
+
+# Unit Test Framework Requirements
+
+Ideally, a unit test framework would offer the following features.
+* run tests in a subprocess
+    * catch and report crashes
+    * provide timeouts to detect endless loops
+    * allow multiple simultaneous test runs
+* provide optional test setup and teardown
+    * test group and test-specific setup and teardown
+* provide meaningful error messages
+* controlled verbosity
+* multiple output formats
